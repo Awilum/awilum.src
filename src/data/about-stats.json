@@ -1,24 +1,24 @@
 {
   "schema": "awilum.github.io/about-stats/1",
-  "retrievedAt": "2026-11-26T12:58:45.663Z",
+  "retrievedAt": "2026-11-30T14:10:34.222Z",
   "sources": [
     {
       "source": "GitHub",
       "url": "https://api.github.com/users/Awilum",
       "status": "ok",
-      "retrievedAt": "2026-11-26T12:58:45.939Z"
+      "retrievedAt": "2026-11-30T14:10:34.551Z"
     },
     {
       "source": "Stepik",
       "url": "https://stepik.org/api/users/561566563",
       "status": "ok",
-      "retrievedAt": "2026-11-26T12:58:46.804Z"
+      "retrievedAt": "2026-11-30T14:10:35.545Z"
     },
     {
       "source": "StepStat",
       "url": "https://stepstat.ru/user/561566563",
       "status": "ok",
-      "retrievedAt": "2026-11-26T12:58:45.745Z"
+      "retrievedAt": "2026-11-30T14:10:34.347Z"
     },
     {
       "source": "LinkedIn",
@@ -32,7 +32,7 @@
     "name": "Sergey Romanenko",
     "publicRepos": 118,
     "publicGists": 32,
-    "followers": 241,
+    "followers": 243,
     "following": 146,
     "memberSince": "2010-11-11T09:55:05Z",
     "bio": "Explorer · Photographer · Creator · Engineer",
@@ -42,14 +42,14 @@
     "userId": 561566563,
     "fullName": "Sergey Romanenko",
     "isAuthor": true,
-    "reputation": 3040141,
+    "reputation": 3045986,
     "reputationRank": 32,
     "knowledge": 159,
     "knowledgeRank": 1206399,
     "createdCoursesCount": 26,
     "createdLessonsCount": 1548,
-    "issuedCertificatesCount": 7109,
-    "followersCount": 58689,
+    "issuedCertificatesCount": 7130,
+    "followersCount": 58763,
     "solvedStepsCount": 159,
     "joinDate": "2022-12-09T15:17:11Z",
     "city": null,
@@ -62,11 +62,11 @@
       "lessons": 1548,
       "quizzes": 3418,
       "codeTasks": 4550,
-      "certificatesIssued": 7106,
-      "reviews": 1399,
-      "students": 74459,
-      "followers": 58680,
-      "reputation": 3039758,
+      "certificatesIssued": 7125,
+      "reviews": 1403,
+      "students": 74601,
+      "followers": 58752,
+      "reputation": 3045281,
       "knowledge": 159
     },
     "awards": [
