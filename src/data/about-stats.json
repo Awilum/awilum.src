@@ -1,24 +1,24 @@
 {
   "schema": "awilum.github.io/about-stats/1",
-  "retrievedAt": "2026-11-30T14:10:34.222Z",
+  "retrievedAt": "2026-12-04T04:40:27.759Z",
   "sources": [
     {
       "source": "GitHub",
       "url": "https://api.github.com/users/Awilum",
       "status": "ok",
-      "retrievedAt": "2026-11-30T14:10:34.551Z"
+      "retrievedAt": "2026-12-04T04:40:27.943Z"
     },
     {
       "source": "Stepik",
       "url": "https://stepik.org/api/users/561566563",
       "status": "ok",
-      "retrievedAt": "2026-11-30T14:10:35.545Z"
+      "retrievedAt": "2026-12-04T04:40:28.170Z"
     },
     {
       "source": "StepStat",
       "url": "https://stepstat.ru/user/561566563",
       "status": "ok",
-      "retrievedAt": "2026-11-30T14:10:34.347Z"
+      "retrievedAt": "2026-12-04T04:40:27.817Z"
     },
     {
       "source": "LinkedIn",
@@ -30,7 +30,7 @@
   "github": {
     "username": "Awilum",
     "name": "Sergey Romanenko",
-    "publicRepos": 118,
+    "publicRepos": 119,
     "publicGists": 32,
     "followers": 243,
     "following": 146,
@@ -42,14 +42,14 @@
     "userId": 561566563,
     "fullName": "Sergey Romanenko",
     "isAuthor": true,
-    "reputation": 3045986,
+    "reputation": 3051954,
     "reputationRank": 32,
     "knowledge": 159,
     "knowledgeRank": 1206399,
     "createdCoursesCount": 26,
-    "createdLessonsCount": 1548,
-    "issuedCertificatesCount": 7130,
-    "followersCount": 58763,
+    "createdLessonsCount": 1549,
+    "issuedCertificatesCount": 7158,
+    "followersCount": 58864,
     "solvedStepsCount": 159,
     "joinDate": "2022-12-09T15:17:11Z",
     "city": null,
@@ -59,14 +59,14 @@
     "userId": 561566563,
     "metrics": {
       "createdCourses": 26,
-      "lessons": 1548,
+      "lessons": 1549,
       "quizzes": 3418,
       "codeTasks": 4550,
-      "certificatesIssued": 7125,
-      "reviews": 1403,
-      "students": 74601,
-      "followers": 58752,
-      "reputation": 3045281,
+      "certificatesIssued": 7157,
+      "reviews": 1409,
+      "students": 74744,
+      "followers": 58861,
+      "reputation": 3051808,
       "knowledge": 159
     },
     "awards": [
