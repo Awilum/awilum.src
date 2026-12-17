@@ -1,24 +1,24 @@
 {
   "schema": "awilum.github.io/about-stats/1",
-  "retrievedAt": "2026-12-14T19:51:31.955Z",
+  "retrievedAt": "2026-12-17T10:16:32.823Z",
   "sources": [
     {
       "source": "GitHub",
       "url": "https://api.github.com/users/Awilum",
       "status": "ok",
-      "retrievedAt": "2026-12-14T19:51:32.311Z"
+      "retrievedAt": "2026-12-17T10:16:33.175Z"
     },
     {
       "source": "Stepik",
       "url": "https://stepik.org/api/users/561566563",
       "status": "ok",
-      "retrievedAt": "2026-12-14T19:51:33.176Z"
+      "retrievedAt": "2026-12-17T10:16:35.185Z"
     },
     {
       "source": "StepStat",
       "url": "https://stepstat.ru/user/561566563",
       "status": "ok",
-      "retrievedAt": "2026-12-14T19:51:31.987Z"
+      "retrievedAt": "2026-12-17T10:16:32.876Z"
     },
     {
       "source": "LinkedIn",
@@ -42,31 +42,31 @@
     "userId": 561566563,
     "fullName": "Sergey Romanenko",
     "isAuthor": true,
-    "reputation": 3070419,
+    "reputation": 3074764,
     "reputationRank": 31,
     "knowledge": 159,
     "knowledgeRank": 1206399,
     "createdCoursesCount": 26,
-    "createdLessonsCount": 1593,
-    "issuedCertificatesCount": 7257,
-    "followersCount": 59177,
+    "createdLessonsCount": 1604,
+    "issuedCertificatesCount": 7287,
+    "followersCount": 59241,
     "solvedStepsCount": 159,
     "joinDate": "2022-12-09T15:17:11Z",
     "city": null,
-    "shortBio": "Автор интерактивных курсов и тренажеров по JavaScript, Python, Java, C#, SQL, GO, Kotlin, PHP. Более 70 000 студентов."
+    "shortBio": "Автор интерактивных курсов и тренажеров по JavaScript, Python, Java, C#, SQL, GO, Kotlin, PHP. Более 75 000 студентов."
   },
   "stepStat": {
     "userId": 561566563,
     "metrics": {
       "createdCourses": 26,
-      "lessons": 1593,
+      "lessons": 1604,
       "quizzes": 4086,
       "codeTasks": 7722,
-      "certificatesIssued": 7252,
-      "reviews": 1427,
-      "students": 75182,
-      "followers": 59159,
-      "reputation": 3069705,
+      "certificatesIssued": 7283,
+      "reviews": 1429,
+      "students": 75278,
+      "followers": 59223,
+      "reputation": 3074630,
       "knowledge": 159
     },
     "awards": [
