@@ -1,24 +1,24 @@
 {
   "schema": "awilum.github.io/about-stats/1",
-  "retrievedAt": "2026-12-28T12:04:47.216Z",
+  "retrievedAt": "2026-12-31T11:24:41.809Z",
   "sources": [
     {
       "source": "GitHub",
       "url": "https://api.github.com/users/Awilum",
       "status": "ok",
-      "retrievedAt": "2026-12-28T12:04:47.857Z"
+      "retrievedAt": "2026-12-31T11:24:42.500Z"
     },
     {
       "source": "Stepik",
       "url": "https://stepik.org/api/users/561566563",
       "status": "ok",
-      "retrievedAt": "2026-12-28T12:04:47.615Z"
+      "retrievedAt": "2026-12-31T11:24:42.463Z"
     },
     {
       "source": "StepStat",
       "url": "https://stepstat.ru/user/561566563",
       "status": "ok",
-      "retrievedAt": "2026-12-28T12:04:47.277Z"
+      "retrievedAt": "2026-12-31T11:24:41.850Z"
     },
     {
       "source": "LinkedIn",
@@ -42,14 +42,14 @@
     "userId": 561566563,
     "fullName": "Sergey Romanenko",
     "isAuthor": true,
-    "reputation": 3088709,
+    "reputation": 3091274,
     "reputationRank": 31,
     "knowledge": 159,
     "knowledgeRank": 1206399,
     "createdCoursesCount": 26,
     "createdLessonsCount": 1623,
-    "issuedCertificatesCount": 7391,
-    "followersCount": 59409,
+    "issuedCertificatesCount": 7403,
+    "followersCount": 59435,
     "solvedStepsCount": 159,
     "joinDate": "2022-12-09T15:17:11Z",
     "city": null,
@@ -62,11 +62,11 @@
       "lessons": 1623,
       "quizzes": 4086,
       "codeTasks": 7722,
-      "certificatesIssued": 7391,
+      "certificatesIssued": 7403,
       "reviews": 1437,
       "students": 75550,
-      "followers": 59403,
-      "reputation": 3088528,
+      "followers": 59434,
+      "reputation": 3091149,
       "knowledge": 159
     },
     "awards": [
